@@ -4,7 +4,7 @@ A Python-based GUI calculator that demonstrates **Reverse Polish Notation (RPN)*
 
 ## Overview
 
-This project implements a fully functional RPN calculator using **Python** and **Flutter**, a Flutter-powered Python framework for building interactive user interfaces.
+This project implements a fully functional RPN calculator using **Python** and **Flet**, a Python framework powered by Flutter for building interactive user interfaces.
 
 Unlike a normal calculator, an RPN calculator uses postfix notation, where operators come after operands. For example:
 
@@ -35,7 +35,7 @@ The main goal of this project is not only to calculate results, but also to help
 | Area | Technology |
 |---|---|
 | Programming Language | Python 3.10+ |
-| GUI Framework | Flut |
+| GUI Framework | Flet |
 | UI Foundation | Flutter-powered interface through Flet |
 | Core Concept | Stack data structure, LIFO |
 
@@ -66,8 +66,8 @@ RPNCalculator/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/RPNCalculator.git
-cd RPNCalculator
+git clone https://github.com/Subashsuresh99/RPN_Calculator.git
+cd RPN_Calculator
 ```
 
 ### 2. Create a virtual environment
@@ -136,4 +136,4 @@ This project demonstrates how stack-based calculation works and how data structu
 
 ## License
 
-This project is intended for academic and learning purposes. Add a license if you plan to publish it as an open-source project.
+This project was developed for academic and learning purposes. No explicit open-source license is included.
